@@ -5,7 +5,7 @@
 { "TanTan Dbl US",   // TanTan Double US with Energy Monitoring
      GPIO_LED1_INV,    // GPIO00 Buttom Red LED
      GPIO_USER,        // GPIO01
-     GPIO_USER,        // GPIO02
+     GPIO_USER,        // GPIO02 Both Blue LED_INV
      GPIO_USER,        // GPIO03
      GPIO_REL1,        // GPIO04 Relay 1 (0 = Off, 1 = On)
      GPIO_HJL_CF,      // GPIO05 BL0937 or HJL-01 CF power
