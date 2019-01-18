@@ -1,5 +1,5 @@
 * relay 1 is the outlet on the left and top button. this is the problem led.
-* relay 2 is the outlet on the right and bottom button. this LED seems to be attached to the relay.
+* relay 2 is the outlet on the right and bottom button. this LED seems to be tied to the relay.
   
 ```  
 { "TanTan Dbl US",   // TanTan Double US with Energy Monitoring
