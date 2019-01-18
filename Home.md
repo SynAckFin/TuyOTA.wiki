@@ -13,7 +13,10 @@
 
 # Failures
 
-| Device | Reported By |
-|-------|----------|
+| Device | Reported By |FW Version|
+|-------|----------|----------|
 | Bestek MRJ1011 (brick)| thecrazymonkey|
+|SM-PW702 Single Outlet| eWill2 |1.0.6|
+|AWP04L Single Outlet| eWill2 |1.0.5|
+
 
