@@ -7,7 +7,7 @@
 | [TanTan Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
 |  [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
 | [Teckin Outlet](https://www.amazon.com/gp/product/B079Q5W22B)<br>- set as Teckin US in tasmota | loph917 |
-| [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S) | Zebble |
+| [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S)) | Zebble |
 | [CE Dimmer - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer) | Zebble |
 | **[Feit WiFi Bulb](https://fccid.io/SYW-A19RGBWAGT1/Internal-Photos/Internal-Photos-4018527) | Zebble |
 
