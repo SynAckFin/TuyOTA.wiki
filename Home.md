@@ -7,6 +7,7 @@
 | TanTan US Outlet WP3<br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
 | [TanTan US Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
 |  [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
+| [ZooZee Smart Plug (round)](https://www.amazon.com/Compatible-Assistant-ZOOZEE-Function-Required/dp/B07J2MQHFH)<br>- set as Teckin US (no reporting) | bkpsu |
 | [Teckin Outlet](https://www.amazon.com/gp/product/B079Q5W22B)<br>- set as Teckin US in tasmota | loph917 |
 | [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S)) | Zebble |
 | [CE Dimmer - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer) | Zebble |
