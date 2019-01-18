@@ -9,7 +9,7 @@
 | [Teckin Outlet](https://www.amazon.com/gp/product/B079Q5W22B)<br>- set as Teckin US in tasmota | loph917 |
 | [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S)) | Zebble |
 | [CE Dimmer - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer) | Zebble |
-| [Feit WiFi Bulb](https://fccid.io/SYW-A19RGBWAGT1/Internal-Photos/Internal-Photos-4018527)<br>- Not fully supported by Tasmota yet.<br>- Requires SM16726 driver (FastLED) to be added.<br> | Zebble |
+| [Feit WiFi Bulb - Costco](https://fccid.io/SYW-A19RGBWAGT1/Internal-Photos/Internal-Photos-4018527)<br>- Not fully supported by Tasmota yet.<br>- Requires SM16726 driver (FastLED) to be added.<br> | Zebble |
 
 # Failures
 
