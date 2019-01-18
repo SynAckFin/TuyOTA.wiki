@@ -9,5 +9,5 @@
 
 | Device | Reported By |
 |-------|----------|
-
+| Bestek MRJ1011 (brick)| thecrazymonkey|
 
