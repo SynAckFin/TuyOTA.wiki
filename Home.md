@@ -3,6 +3,7 @@
 | Device | Reported By |
 |-------|----------|
 | SP23 | Aterfax |
+| Gosund Round Outlet (Script worked on 1 of 2)| dhami220|
 
 # Failures
 
