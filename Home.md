@@ -6,8 +6,8 @@
 | [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) US Round Socket - identical to TanTan WP3<br>- Script worked on 1 of 2<br>- Script worked on all four of mine. I just had to repeat executing the script over and over until it succeeded. [This may now be corrected](https://github.com/SynAckFin/TuyOTA/issues/2#issuecomment-455770030).<br>[Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870) |dhami220<br><br>meingraham|
 | [TanTan WP3](https://amazon.com/gp/product/B079KYVRN8/) US Round Socket<br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
 | [TanTan US Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
-[iClever IC-BS06](https://amazon.com/gp/product/B078TW292H/) "Smart Outdoor Outlet"<br>- GPIO4 blue LEDi, 5 green, 12 relay1, 14 relay2, button unknown maybe inverted | sylvandb |
-|  [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
+[iClever IC-BS06](https://amazon.com/gp/product/B078TW292H/) "Smart Outdoor Outlet"<br>- GPIO4 blue LEDi, 5 green, 12 relay1, 14 relay2, 13 button| sylvandb |
+| [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
 | [ZooZee Smart Plug (round)](https://www.amazon.com/Compatible-Assistant-ZOOZEE-Function-Required/dp/B07J2MQHFH)<br>- set as Teckin US (no reporting) | bkpsu |
 | [Teckin Outlet](https://www.amazon.com/gp/product/B079Q5W22B)<br>- set as Teckin US in tasmota | loph917 |
 | [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S)) | Zebble |
