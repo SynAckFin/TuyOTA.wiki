@@ -3,8 +3,8 @@
 | Device | Reported By |
 |-------|----------|
 | [Teckin SP23](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) <br>- set as BlitzWolf SHP2 config in Tasmota | Aterfax |
-| [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) Round US Outlet - identical to TanTan WP3<br>- Script worked on 1 of 2<br><br>- Script worked on all four of mine. I just had to repeat executing the script over and over ([see Issue #6](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455744668)) until it succeeded.|dhami220<br><br>meingraham|
-| TanTan WP3 - US round outlet <br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
+| [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) US Round Socket - identical to TanTan WP3<br>- Script worked on 1 of 2<br><br>- Script worked on all four of mine. I just had to repeat executing the script over and over ([see Issue #6](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455744668)) until it succeeded.|dhami220<br><br>meingraham|
+| TanTan WP3 - US Round Socket<br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
 | [TanTan US Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
 |  [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
 | [ZooZee Smart Plug (round)](https://www.amazon.com/Compatible-Assistant-ZOOZEE-Function-Required/dp/B07J2MQHFH)<br>- set as Teckin US (no reporting) | bkpsu |
