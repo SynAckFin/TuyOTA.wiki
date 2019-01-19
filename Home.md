@@ -12,6 +12,7 @@
 | [CE Wifi Plug - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/CE-Smart-Home---LA-WF3-Wifi-Plug-(TYWE2S)) | Zebble |
 | [CE Dimmer - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer) | Zebble |
 | [Feit WiFi Bulb - Costco](https://fccid.io/SYW-A19RGBWAGT1/Internal-Photos/Internal-Photos-4018527)<br>- Not fully supported by Tasmota yet.<br>- Requires SM16726 driver (FastLED) to be added.<br> | Zebble |
+| [Esicoo Round Plug](https://www.amazon.com/gp/product/B07DYMS1L3)<br>- GPIO1 - Switch1, GPIO13 - Led1i, GPIO14 - Relay1<br> | digiblur |
 
 # Failures
 
