@@ -3,7 +3,7 @@
 | Device | Reported By |
 |-------|----------|
 | [Teckin SP23](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) <br>- set as BlitzWolf SHP2 config in Tasmota | Aterfax |
-| Gosund Round Outlet (Script worked on 1 of 2)<br>- WP3 identical to TanTan WP3| dhami220|
+| Gosund Round Outlet (Script worked on 1 of 2)<br>- WP3 identical to TanTan WP3| dhami220 @meingraham|
 | TanTan WP3 - US round outlet <br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
 | [TanTan US Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
 |  [ZooZee Outlet](https://www.amazon.com/gp/product/B07J2LR5KN)<br>- set as Teckin US in tasmota | loph917 |
