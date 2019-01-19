@@ -14,7 +14,9 @@
 | [CE Dimmer - Costco](https://github.com/arendst/Sonoff-Tasmota/wiki/Tuya-Dimmer) | Zebble |
 | [Feit WiFi Bulb - Costco](https://fccid.io/SYW-A19RGBWAGT1/Internal-Photos/Internal-Photos-4018527)<br>- Not fully supported by Tasmota yet.<br>- Requires SM16726 driver (FastLED) to be added.<br> | Zebble |
 | [Esicoo Round Plug](https://www.amazon.com/gp/product/B07DYMS1L3)<br>- GPIO1 - Switch1, GPIO13 - Led1i, GPIO14 - Relay1<br> | digiblur |
-| [eMylo Smart Switch](https://www.amazon.com/dp/B07FPCJ1L4/ref=twister_B07GZFLJR6?_encoding=UTF8&psc=1) | DamonDins |
+| [eMylo Smart Switch](https://www.amazon.com/dp/B07FPCJ1L4/ref=twister_B07GZFLJR6?_encoding=UTF8&psc=1) | damondins |
+| [Merkury Bulb - Walmart](https://www.walmart.com/search/?query=Merkury- Not fully supported by Tasmota yet.- Not fully Must Set module to Magic Home (34). White and Dim Only No RGB | damondins |
+
 # Failures
 
 | Device | Reported By |FW Version|
