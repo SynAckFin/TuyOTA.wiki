@@ -19,7 +19,7 @@
 | Device | Reported By |FW Version|
 |-------|----------|----------|
 | Bestek MRJ1011 (brick)| thecrazymonkey|
-|SM-PW702 Single Outlet| eWill2 |1.0.6|
+|[SM-PW702 Single Outlet](https://amazon.com/gp/product/B071CJNRHR)| eWill2 |1.0.6|
 |AWP04L Single Outlet| eWill2 |1.0.5|
 |[XS-SSA06 RGB "Round Mini Socket"](https://amazon.com/gp/product/B07HH29XNS/) (brick)| sylvandb| wifi/mcu 1.0.2|
 
