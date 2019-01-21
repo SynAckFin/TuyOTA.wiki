@@ -1,3 +1,5 @@
+https://github.com/arendst/Sonoff-Tasmota/wiki/Sonoff-Pow-and-Pow-R2#calibration
+
 Same method as any Tasmota:
 
 1. Prerequisites
