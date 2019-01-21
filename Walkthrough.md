@@ -154,14 +154,14 @@ If the error persists then try rebooting the device just before running the scri
 DHCP Discover 88:99:aa:bb:cc:dd 10.44.57.222
 DHCP Request 88:99:aa:bb:cc:dd 10.44.57.222
 ```
-This is the scripts built in DHCP server handing out an IP address. 
+This is the script's built in DHCP server handing out an IP address. 
 It is a good sign and is probably your device, but could also be because something else on your network just happened to ask for an address at this time.
 ```
 **** New device detected. ID: 06823735bcddc20dec14 IP:10.44.57.222
 ```
 This is good news. Note that the IP address is the same as the one handed out by the DHCP server.
 
-This means that the device is now using the scripts ZAGDU-789 access point. If you suspected that your device had turned into a brick then this demonstrates that it is still in working order.
+This means that the device is now using the script's ZAGDU-789 access point. If you suspected that your device had turned into a brick then this demonstrates that it is still in working order.
 ```
 **** New device looks to be part way through upgrading
 **** Forcing it to retry the upgrade
