@@ -2,6 +2,7 @@
 
 | Device | Reported By |
 |-------|----------|
+| [Hyleton-311 / XP61065] (https://www.amazon.com/Hyleton-Assitant-Control-Devices-Anywhere/dp/B078NC4F4D) <br>- set as Hilton-313 in tasmota | AndyRph |
 | [Teckin SP23](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) <br>- set as BlitzWolf SHP2 config in Tasmota | Aterfax |
 | [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) US Round Socket - identical to TanTan WP3<br>- Script worked on 1 of 2<br>- Script worked on all four of mine. I just had to repeat executing the script over and over until it succeeded. [This may now be corrected](https://github.com/SynAckFin/TuyOTA/issues/2#issuecomment-455770030).<br>[Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870) |dhami220<br><br>meingraham|
 | [TanTan WP3](https://amazon.com/gp/product/B079KYVRN8/) US Round Socket<br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
@@ -26,4 +27,3 @@
 |[SM-PW702 Single Outlet (brick)](https://amazon.com/gp/product/B071CJNRHR)| eWill2 |1.0.6|
 |[AWP04L Single Outlet(brick)](https://amazon.com/gp/product/B0786KDZNX)| eWill2 |1.0.5|
 |[XS-SSA06 RGB](https://amazon.com/gp/product/B07HH29XNS/) "Round Mini Socket" (brick)| sylvandb| wifi/mcu 1.0.2|
-
