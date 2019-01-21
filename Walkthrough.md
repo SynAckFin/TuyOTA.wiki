@@ -215,7 +215,7 @@ URL: /gw.json?a=s.gw.upgrade.updatestatus
 Response: HTTP/1.1 200 OK
 {"t":1547586211,"e":false,"success":true}
 ```
-The first `updatestatus` request is your device telling Tuya "I'm upgrading". If you see a second `updatestatus` immediately after the first is is usually the device telling "Tuya" it isn't upgrading due to some problem.
+The first `updatestatus` request is your device telling Tuya "I'm upgrading". If you see a second `updatestatus` immediately after the first it is usually the device telling "Tuya" it isn't upgrading due to some problem.
 ```
 Received DNS query for fakewebsite.
 Sending 10.44.57.1 as response
