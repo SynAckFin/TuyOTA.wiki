@@ -21,7 +21,7 @@
 | [Esicoo Round Plug](https://www.amazon.com/gp/product/B07DYMS1L3)<br>- GPIO1 - Switch1, GPIO13 - Led1i, GPIO14 - Relay1<br> | digiblur |
 | [eMylo Smart Switch](https://www.amazon.com/dp/B07FPCJ1L4/ref=twister_B07GZFLJR6?_encoding=UTF8&psc=1) | damondins |
 | [Merkury Wifi Bulb - Walmart](https://www.walmart.com/search/?query=Merkury)<br>- Not fully supported by Tasmota yet.<br>- Must Set module to Magic Home (34). White and Dim Only No RGB | damondins |
-|[ZEOOTA Wifi Smart Power Strip 4 EU outlets with 4 USB ports (TYWE2S)](https://es.aliexpress.com/item/Wifi-de-potencia-inteligente-de-4-EU-de-enchufe-con-USB-4-de-carga-de-puerto/32864686078.html)|DAVIZINH0|
+|[ZEOOTA Wifi Smart Power Strip 4 EU outlets with 4 USB ports (TYWE2S)](https://es.aliexpress.com/item/Wifi-de-potencia-inteligente-de-4-EU-de-enchufe-con-USB-4-de-carga-de-puerto/32864686078.html)<br>[Module Configuration](https://groups.google.com/group/sonoffusers/attach/15acafab934de8/Zeoota%20Sonoff%20config.png?part=0.1&view=1&authuser=0)|DAVIZINH0|
 | [Lonsonho Smart Plug](https://es.aliexpress.com/item/Lonsonho-Smart-Plug-Wifi-Smart-Socket-Monitor-de-alimentaci-n-EU-Francia-US-AU-UK-Corea/32901221191.html) | Flipsoo |
 
 # Failures
