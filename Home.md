@@ -1,4 +1,5 @@
 [Identifying the type of Tuya Wi-Fi Module](http://en.hysiry.com/products.aspx?TypeId=10)
+[Tuya Data Sheets](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html)
 
 # Known Working Configurations
 
