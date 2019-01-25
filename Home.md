@@ -1,3 +1,5 @@
+[Identifying the type of Tuya Wi-Fi Module](http://en.hysiry.com/products.aspx?TypeId=10)
+
 # Known Working Configurations
 
 | Device | Reported By |
