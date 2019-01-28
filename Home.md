@@ -26,7 +26,7 @@
 
 # Failures
 
-| Device | Reported By |Tuya FW Version|espchip|
+| Device | Reported By |Tuya FW Version|espchip
 |-------|----------|----------|
 | Bestek MRJ1011 (brick)| thecrazymonkey|
 |[SM-PW702 Single Outlet (brick)](https://amazon.com/gp/product/B071CJNRHR)| eWill2 |1.0.6|TYWE3S
