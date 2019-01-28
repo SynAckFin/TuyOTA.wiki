@@ -26,10 +26,10 @@
 
 # Failures
 
-| Device | Reported By |Tuya FW Version|espchip
+| Device | Reported By |Tuya FW Version|
 |-------|----------|----------|
 | Bestek MRJ1011 (brick)| thecrazymonkey|
-|[SM-PW702 Single Outlet (brick)](https://amazon.com/gp/product/B071CJNRHR)| eWill2 |1.0.6|TYWE3S
+|[SM-PW702 Single Outlet (brick)](https://amazon.com/gp/product/B071CJNRHR)| eWill2 |1.0.6|
 |[AWP04L Single Outlet(brick)](https://amazon.com/gp/product/B0786KDZNX)| eWill2 |1.0.5|
 |[XS-SSA06 RGB](https://amazon.com/gp/product/B07HH29XNS/) "Round Mini Socket" (brick)| sylvandb| wifi/mcu 1.0.2|
 |[TikLok RGBWW Bulb](https://tinyurl.com/ybnf539v) (wont flash)| willngton |1.3.1|
