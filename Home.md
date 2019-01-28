@@ -8,6 +8,8 @@
 |-------|----------|
 | [Hyleton-311 / XP61065](https://www.amazon.com/dp/B078NC4F4D) <br>- set as Hilton-313 in tasmota | AndyRph |
 | [Teckin SP23](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) <br>- set as BlitzWolf SHP2 config in Tasmota | Aterfax |
+| [Teckin SP10](https://www.amazon.com/Compatible-Assistant-TECKIN-Function-Required/dp/B07FQJ8KC4)<br>[Configuration](https://user-images.githubusercontent.com/46800436/51421268-feb06580-1b69-11e9-9623-a1e854b2b388.png) | axiom00 |
+| [OUKITEL X6P](https://www.amazon.com/OUKITEL-X6P-Control-Required-Listed-4/dp/B07JK5MJBK)<br>- same configuration as Tecking SP10 | amitubale |
 | [Gosund WP3](https://www.amazon.com/Assistant-Required-Enabled-Control-Gosund/dp/B072ZX8RTZ) US Round Socket - identical to [TanTan WP3](https://amazon.com/gp/product/B079KYVRN8/)<br>- Script worked on 1 of 2<br><br>- Script worked on all four of mine. I just had to repeat executing the script over and over until it succeeded. [This may now be corrected](https://github.com/SynAckFin/TuyOTA/issues/2#issuecomment-455770030).<br>[Configuration](https://github.com/SynAckFin/TuyOTA/issues/6#issuecomment-455781870) |dhami220<br><br>meingraham<br><br>|
 | [TanTan WP3](https://amazon.com/gp/product/B079KYVRN8/) US Round Socket<br>- button on GPIO4, 12 is the red LED, 13 blue, and relay on 14 | sylvandb |
 | [TanTan US Double Outlet](https://www.amazon.com/gp/product/B07CPT91M9)<br>- LEDs aren't quite right (everything else works as expected) <br>- see [here](tantandouble.md) for sonoff_template.h | loph917 |
