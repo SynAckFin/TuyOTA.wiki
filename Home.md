@@ -27,7 +27,7 @@
 |[ZEOOTA Wifi Smart Power Strip 4 EU outlets with 4 USB ports (TYWE2S)](https://es.aliexpress.com/item/Wifi-de-potencia-inteligente-de-4-EU-de-enchufe-con-USB-4-de-carga-de-puerto/32864686078.html)<br>[Module Configuration](https://groups.google.com/group/sonoffusers/attach/15acafab934de8/Zeoota%20Sonoff%20config.png?part=0.1&view=1)|DAVIZINH0|
 | [Lonsonho Smart Plug](https://es.aliexpress.com/item/Lonsonho-Smart-Plug-Wifi-Smart-Socket-Monitor-de-alimentaci-n-EU-Francia-US-AU-UK-Corea/32901221191.html) | Flipsoo |
 | [Avatar Control AWP07L](https://www.amazon.de/gp/product/B07D73S72W)<br>- after Update LED & Button not working, webfrontend OK, <br>- OTA Update to 6.1.4 OK, set as Module Generic in Tasmota config, D3=57, D4=56, D7=17, D8=21, other=00 <br>- Button & LED OK, at the moment no power meter  | Servidge |
-| [Amysen YX-WS01](https://www.amazon.com/gp/product/B078K432TK)<br>- Flashed following the script<br>- Set as Module Type Generic in Tasmota config<br>- GPIO1 = Button1, GPIO12 = Led2i, GPIO13 = Led1i, GPIO14 = Relay1 | prndlrm |
+| [Amysen YX-WS01](https://www.amazon.com/gp/product/B078K432TK) smart plug<br>- Flashed following the script<br>- Set as Module Type Generic in Tasmota config<br>- GPIO1 = Button1, GPIO12 = Led2i, GPIO13 = Led1i, GPIO14 = Relay1 | prndlrm |
 
 # Failures
 
