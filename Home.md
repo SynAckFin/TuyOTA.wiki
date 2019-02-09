@@ -6,7 +6,7 @@
 
 | Device | Reported By |
 |-------|----------|
-|[SP-201](https://www.amazon.com/Outlet-Compatible-Monitoring-Function-Required/dp/B079Q5W22B) smart plug<br>- Flashed after adding new module in sonoff/sonoff_template.h as <BR>`{"SP201",GPIO_LED1_INV,//GPIO00 Led(1=On,0=Off)-Power status
+|[SP-201](https://www.amazon.com/gp/product/B07L63S731) Orange Tech 2 in 1 Smart Energy Monitoring Socket Wifi Mini Outlet - Flashed after adding new module in sonoff/sonoff_template.h as <BR>`{"SP201",GPIO_LED1_INV,//GPIO00 Led(1=On,0=Off)-Power status
 0,0,
 GPIO_NRG_SEL_INV,//GPIO03 HLWBL-HJL-01-Seloutput(1=Voltage)
 GPIO_KEY1,//GPIO04 Button1
