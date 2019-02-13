@@ -6,17 +6,7 @@
 
 | Device | Reported By |
 |-------|----------|
-|[SP-201](https://www.amazon.com/gp/product/B07L63S731) Orange Tech 2 in 1 Smart Energy Monitoring Socket Wifi Mini Outlet - Flashed after adding new module in sonoff/sonoff_template.h as <BR>`{"SP201",GPIO_LED1_INV,//GPIO00 Led(1=On,0=Off)-Power status
-0,0,
-GPIO_NRG_SEL_INV,//GPIO03 HLWBL-HJL-01-Seloutput(1=Voltage)
-GPIO_KEY1,//GPIO04 Button1
-GPIO_HJL_CF,//GPIO05 HLW8012 BL0937orHJL-01 CFpower
-0,0,
-GPIO_REL1,//GPIO12 Relay1(0=Off,1=On)
-GPIO_KEY2,//GPIO13 Button2
-GPIO_NRG_CF1,//GPIO14 HLWBL BL0937orHJL-01CF1 current/voltage
-GPIO_REL2,//GPIO15 Relay2(0=Off,1=On)
-0,0} `| balvant813 |
+|[SP-201](https://www.amazon.com/gp/product/B07L63S731) Orange Tech 2 in 1 Smart Energy Monitoring Socket Wifi Mini Outlet<BR> Use new feature 'template' in Sonoff-Tasmota-6.4.1.16 - Using device web GUI, on console enter<BR>`otaurl http://thehackbox.org/tasmota/sonoff.bin` <BR> `upgrade 1` <BR> after restart enter <BR>`template {"NAME":"SP201","GPIO":[56,0,0,131,17,134,0,0,21,18,132,22,0],"FLAG":0,"BASE":18}` <BR> from configuration-module select `SP201(0)` - Done! | balvant813 | 
 | [Hyleton-311 / XP61065](https://www.amazon.com/dp/B078NC4F4D) <br>- set as Hilton-313 in tasmota | AndyRph |
 | [Teckin SP23](https://www.amazon.co.uk/TECKIN-Outlet-Wireless-Control-Required/dp/B07CVJYV3G) <br>- set as BlitzWolf SHP2 config in Tasmota | Aterfax |
 | [Teckin SP22 v1.4](https://www.amazon.de/gp/product/B07CDCYLQ6)<br> - set as Module (Teckin (52) in Tasmota config after update | Servidge |
