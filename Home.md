@@ -1,6 +1,6 @@
 [Identifying the type of Tuya Wi-Fi Module](http://en.hysiry.com/products.aspx?TypeId=10)
 
-[Tuya Data Sheets](https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html)
+[Tuya Data Sheets](https://developer.tuya.com/en/docs/iot/wifie1smodule?id=K9605thnvg3e7) - _original dead link https://docs.tuya.com/en/hardware/WiFi-module/wifi-e1s-module.html_
 
 # Known Working Configurations
 
